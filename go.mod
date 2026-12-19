@@ -1,3 +1,3 @@
-module WSUniversalLib
+module wsuniversallib
 
 go 1.26.0

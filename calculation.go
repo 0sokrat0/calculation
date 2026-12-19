@@ -11,11 +11,9 @@ var categoryRates = map[int]float64{1: 1.15, 2: 1.4, 3: 2.05}
 
 var supplierLossPercent = map[int]float64{1: 0.3, 2: 0.12}
 
-type Calculation struct{}
-
-func (Calculation) GetQuantityForOrder(categoryId, supplierId, count int, price, discount float32) int {
-	rate, okCategory := categoryRates[categoryId]
-	loss, okSupplier := supplierLossPercent[supplierId]
+func QuantityForOrder(categoryID, supplierID, count int, price, discount float32) int {
+	rate, okCategory := categoryRates[categoryID]
+	loss, okSupplier := supplierLossPercent[supplierID]
 	if !okCategory || !okSupplier || count <= 0 || price <= 0 || discount < 0 || discount > 100 {
 		return invalid
 	}
