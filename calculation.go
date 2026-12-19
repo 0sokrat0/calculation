@@ -1,4 +1,4 @@
-package wsuniversallib
+package calculation
 
 import "math"
 

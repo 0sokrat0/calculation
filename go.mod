@@ -1,3 +1,3 @@
-module wsuniversallib
+module calculation
 
 go 1.26.0
